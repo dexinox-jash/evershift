@@ -1,0 +1,32 @@
+﻿
+> shiftgenie@2.0.0 build
+> next build
+
+node.exe :  ΓÜá Specified "headers" will not automatically work with "output: export". See more info here: 
+https://nextjs.org/docs/messages/export-no-custom-routes
+At line:1 char:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( ΓÜá Specified ...o-custom-routes:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ ΓÜá Specified "headers" will not automatically work with "output: export". See more info here: 
+https://nextjs.org/docs/messages/export-no-custom-routes
+   Γû▓ Next.js 14.0.4
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+Failed to compile.
+
+./src/app/api/swaps/offer/route.ts:250:11
+Type error: Object literal may only specify known properties, and 'requester' does not exist in type 
+'SwapOfferInclude<DefaultArgs>'.
+
+[0m [90m 248 |[39m             }[33m,[39m[0m
+[0m [90m 249 |[39m           }[33m,[39m[0m
+[0m[31m[1m>[22m[39m[90m 250 |[39m           requester[33m:[39m {[0m
+[0m [90m     |[39m           [31m[1m^[22m[39m[0m
+[0m [90m 251 |[39m             select[33m:[39m {[0m
+[0m [90m 252 |[39m               id[33m:[39m [36mtrue[39m[33m,[39m[0m
+[0m [90m 253 |[39m               name[33m:[39m [36mtrue[39m[33m,[39m[0m

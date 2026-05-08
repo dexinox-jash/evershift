@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline - ShiftGenie</title>
+  <meta name="theme-color" content="#0d9488">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192x192.png">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+      background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 400px;
+      background: white;
+      border-radius: 24px;
+      padding: 48px 32px;
+      box-shadow: 0 20px 60px rgba(13, 148, 136, 0.15);
+    }
+
+    .icon {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 32px;
+      background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+      border-radius: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      color: white;
+      font-weight: bold;
+      box-shadow: 0 10px 30px rgba(13, 148, 136, 0.3);
+    }
+
+    h1 {
+      color: #134e4a;
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #5c7c79;
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      background: #f0fdfa;
+      border-radius: 50px;
+      color: #0d9488;
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: #ef4444;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    button {
+      padding: 14px 24px;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(13, 148, 136, 0.3);
+    }
+
+    .btn-secondary {
+      background: #f0fdfa;
+      color: #0d9488;
+    }
+
+    .btn-secondary:hover {
+      background: #ccfbf1;
+    }
+
+    .cached-content {
+      margin-top: 32px;
+      padding-top: 32px;
+      border-top: 1px solid #e5e7eb;
+    }
+
+    .cached-content h2 {
+      color: #134e4a;
+      font-size: 18px;
+      margin-bottom: 16px;
+    }
+
+    .cached-list {
+      list-style: none;
+      text-align: left;
+    }
+
+    .cached-list li {
+      padding: 12px 16px;
+      background: #f9fafb;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      color: #374151;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cached-list li::before {
+      content: "✓";
+      color: #0d9488;
+      font-weight: bold;
+    }
+
+    .info-box {
+      margin-top: 24px;
+      padding: 16px;
+      background: #fffbeb;
+      border-radius: 12px;
+      border-left: 4px solid #f59e0b;
+    }
+
+    .info-box p {
+      margin: 0;
+      color: #92400e;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon">SG</div>
+    <h1>You're Offline</h1>
+    <p>Don't worry! ShiftGenie works offline. Your changes will sync automatically when you're back online.</p>
+    
+    <div class="status">
+      <span class="status-dot"></span>
+      <span>Waiting for connection...</span>
+    </div>
+
+    <div class="actions">
+      <button class="btn-primary" onclick="window.location.reload()">
+        Try Again
+      </button>
+      <button class="btn-secondary" onclick="window.location.href='/'">
+        Go to Home
+      </button>
+    </div>
+
+    <div class="cached-content">
+      <h2>Available Offline</h2>
+      <ul class="cached-list">
+        <li>Your shift schedule</li>
+        <li>Pending swap requests</li>
+        <li>Team contacts</li>
+        <li>Your profile</li>
+      </ul>
+    </div>
+
+    <div class="info-box">
+      <p><strong>Tip:</strong> You can still create swap requests while offline. They'll be sent automatically when your connection is restored.</p>
+    </div>
+  </div>
+
+  <script>
+    // Check connection status periodically
+    function checkConnection() {
+      if (navigator.onLine) {
+        window.location.reload();
+      }
+    }
+
+    // Listen for online event
+    window.addEventListener('online', () => {
+      window.location.reload();
+    });
+
+    // Check every 5 seconds
+    setInterval(checkConnection, 5000);
+
+    // Register service worker if not already registered
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(console.error);
+    }
+  </script>
+</body>
+</html>

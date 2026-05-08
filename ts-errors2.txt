@@ -1,0 +1,35 @@
+﻿src/cron/jobs.ts(512,29): error TS1109: Expression expected.
+src/cron/jobs.ts(512,31): error TS1109: Expression expected.
+src/cron/jobs.ts(512,33): error TS1109: Expression expected.
+src/cron/jobs.ts(512,35): error TS1002: Unterminated string literal.
+src/cron/jobs.ts(513,8): error TS1109: Expression expected.
+src/cron/jobs.ts(513,9): error TS1128: Declaration or statement expected.
+src/cron/jobs.ts(514,2): error TS1109: Expression expected.
+src/cron/jobs.ts(515,16): error TS1005: '(' expected.
+src/cron/jobs.ts(515,47): error TS1005: '{' expected.
+src/cron/jobs.ts(516,20): error TS1005: '(' expected.
+src/cron/jobs.ts(517,2): error TS1005: ',' expected.
+src/cron/jobs.ts(517,8): error TS1003: Identifier expected.
+src/cron/jobs.ts(518,2): error TS1109: Expression expected.
+src/cron/jobs.ts(519,16): error TS1005: '(' expected.
+src/cron/jobs.ts(519,50): error TS1005: '{' expected.
+src/cron/jobs.ts(520,20): error TS1005: '(' expected.
+src/cron/jobs.ts(521,2): error TS1005: ',' expected.
+src/cron/jobs.ts(521,8): error TS1003: Identifier expected.
+src/cron/jobs.ts(522,2): error TS1109: Expression expected.
+src/cron/jobs.ts(523,16): error TS1005: '(' expected.
+src/cron/jobs.ts(523,53): error TS1005: '{' expected.
+src/cron/jobs.ts(524,20): error TS1005: '(' expected.
+src/cron/jobs.ts(525,2): error TS1005: ',' expected.
+src/cron/jobs.ts(525,8): error TS1003: Identifier expected.
+src/cron/jobs.ts(526,2): error TS1109: Expression expected.
+src/cron/jobs.ts(527,16): error TS1005: '(' expected.
+src/cron/jobs.ts(527,50): error TS1005: '{' expected.
+src/cron/jobs.ts(528,20): error TS1005: '(' expected.
+src/cron/jobs.ts(529,2): error TS1005: ',' expected.
+src/cron/jobs.ts(529,8): error TS1003: Identifier expected.
+src/cron/jobs.ts(530,6): error TS1109: Expression expected.
+src/cron/jobs.ts(531,2): error TS1109: Expression expected.
+src/cron/jobs.ts(531,4): error TS1109: Expression expected.
+src/cron/jobs.ts(532,2): error TS1109: Expression expected.
+src/cron/jobs.ts(574,1): error TS1160: Unterminated template literal.

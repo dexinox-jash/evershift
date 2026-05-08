@@ -1,0 +1,170 @@
+﻿src/app/providers.tsx(400,13): error TS18046: 'swRegistration.sync' is of type 'unknown'.
+src/components/shifts/ShiftCard.tsx(62,15): error TS2339: Property 'matchScore' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(70,49): error TS2339: Property 'matchScore' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(76,44): error TS2339: Property 'matchScore' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(79,24): error TS2339: Property 'matchScore' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(103,70): error TS2339: Property 'date' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(113,73): error TS2339: Property 'date' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(120,12): error TS2678: Type '"RESERVED"' is not comparable to type 'ShiftStatus'.
+src/components/shifts/ShiftCard.tsx(128,79): error TS2339: Property 'date' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(136,12): error TS2678: Type '"PENDING"' is not comparable to type 'ShiftStatus'.
+src/components/shifts/ShiftCard.tsx(143,80): error TS2339: Property 'date' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(153,81): error TS2339: Property 'date' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(161,12): error TS2678: Type '"CONFIRMED"' is not comparable to type 'ShiftStatus'.
+src/components/shifts/ShiftCard.tsx(203,14): error TS2339: Property 'matchScore' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(207,35): error TS2339: Property 'matchScore' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(213,39): error TS2339: Property 'matchScore' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(222,43): error TS2339: Property 'shiftType' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(225,24): error TS2339: Property 'shiftType' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(235,41): error TS2339: Property 'unit' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(252,37): error TS2339: Property 'date' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(258,27): error TS2345: Argument of type 'Date' is not assignable to parameter of type 'string'.
+src/components/shifts/ShiftCard.tsx(258,59): error TS2345: Argument of type 'Date' is not assignable to parameter of type 'string'.
+src/components/shifts/ShiftCard.tsx(264,26): error TS2339: Property 'unitName' does not exist on type 'Shift'.
+src/components/shifts/ShiftCard.tsx(271,28): error TS2339: Property 'userName' does not exist on type 'Shift'.
+src/components/swaps/SwapWizard.tsx(29,24): error TS2307: Cannot find module '@/components/ui/slider' or its corresponding type declarations.
+src/components/swaps/SwapWizard.tsx(31,10): error TS2440: Import declaration conflicts with local declaration of 'Label'.
+src/components/swaps/SwapWizard.tsx(341,36): error TS7031: Binding element 'min' implicitly has an 'any' type.
+src/components/swaps/SwapWizard.tsx(341,41): error TS7031: Binding element 'max' implicitly has an 'any' type.
+src/components/swaps/SwapWizard.tsx(403,30): error TS2322: Type '{ children: string; htmlFor: string; className: string; }' is not assignable to type 'IntrinsicAttributes & { children: ReactNode; className?: string | undefined; }'.
+  Property 'htmlFor' does not exist on type 'IntrinsicAttributes & { children: ReactNode; className?: string | undefined; }'.
+src/cron/jobs.ts(306,11): error TS2322: Type '"COMPLETED"' is not assignable to type 'OfferStatus | EnumOfferStatusFilter<"SwapOffer"> | undefined'.
+src/cron/jobs.ts(316,41): error TS2322: Type '"IN_REVIEW"' is not assignable to type 'OfferStatus'.
+src/cron/jobs.ts(322,11): error TS2353: Object literal may only specify known properties, and 'approvalMethod' does not exist in type 'SwapOfferWhereInput'.
+src/cron/jobs.ts(331,11): error TS2353: Object literal may only specify known properties, and 'approvalMethod' does not exist in type 'SwapOfferWhereInput'.
+src/cron/jobs.ts(341,18): error TS2339: Property 'dailyReport' does not exist on type 'PrismaClient<PrismaClientOptions, never, DefaultArgs>'.
+src/cron/jobs.ts(571,5): error TS2322: Type '{ name: string; schedule: string; enabled: boolean; status: string; }[]' is not assignable to type '{ name: string; schedule: string; enabled: boolean; lastRun?: Date | undefined; status: "error" | "warning" | "healthy"; }[]'.
+  Type '{ name: string; schedule: string; enabled: boolean; status: string; }' is not assignable to type '{ name: string; schedule: string; enabled: boolean; lastRun?: Date | undefined; status: "error" | "warning" | "healthy"; }'.
+    Types of property 'status' are incompatible.
+      Type 'string' is not assignable to type '"error" | "warning" | "healthy"'.
+src/hooks/useOffline.ts(245,22): error TS2339: Property 'sync' does not exist on type 'ServiceWorkerRegistration'.
+src/hooks/usePWA.ts(237,9): error TS18046: 'swRegistration.sync' is of type 'unknown'.
+src/hooks/usePWA.ts(342,9): error TS2322: Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'string | BufferSource | null | undefined'.
+  Type 'Uint8Array<ArrayBufferLike>' is not assignable to type 'ArrayBufferView<ArrayBuffer>'.
+    Types of property 'buffer' are incompatible.
+      Type 'ArrayBufferLike' is not assignable to type 'ArrayBuffer'.
+        Type 'SharedArrayBuffer' is missing the following properties from type 'ArrayBuffer': resizable, resize, detached, transfer, transferToFixedLength
+src/hooks/useSwapOffers.ts(365,38): error TS2322: Type '"PENDING"' is not assignable to type 'SwapOfferStatus | undefined'.
+src/hooks/useSwapOffers.ts(548,38): error TS2322: Type '"PENDING"' is not assignable to type 'SwapOfferStatus | undefined'.
+src/lib/approval/approvalRouter.ts(8,35): error TS2724: '"@prisma/client"' has no exported member named 'SwapOfferStatus'. Did you mean 'OfferStatus'?
+src/lib/approval/approvalRouter.ts(112,13): error TS2304: Cannot find name 'canAutoApprove'.
+src/lib/approval/approvalRouter.ts(216,9): error TS2352: Conversion of type 'string | number | boolean | JsonObject | JsonArray | null | undefined' to type 'AutoApproveRules' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type 'JsonValue[]' is missing the following properties from type 'AutoApproveRules': sameUnit, sameRole, maxHours, minNotice, qualifiedUnitsOnly
+src/lib/approval/approvalRouter.ts(227,32): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/approval/approvalRouter.ts(227,68): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/approval/approvalRouter.ts(264,59): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/approval/approvalRouter.ts(268,57): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/approval/approvalRouter.ts(274,17): error TS2339: Property 'requiresManagerApproval' does not exist on type '{ status: OfferStatus; id: string; createdAt: Date; updatedAt: Date; managerId: string | null; requestedShiftId: string; offeredShiftId: string; requesterId: string; ... 9 more ...; expiresAt: Date; } & { ...; }'.
+src/lib/approval/approvalRouter.ts(295,48): error TS2339: Property 'facilityId' does not exist on type '{ status: OfferStatus; id: string; createdAt: Date; updatedAt: Date; managerId: string | null; requestedShiftId: string; offeredShiftId: string; requesterId: string; ... 9 more ...; expiresAt: Date; }'.
+src/lib/approval/approvalRouter.ts(302,34): error TS2322: Type '"SUPERVISOR"' is not assignable to type 'UserRole'.
+src/lib/approval/approvalRouter.ts(312,7): error TS2353: Object literal may only specify known properties, and 'managedUnits' does not exist in type 'UserWhereInput'.
+src/lib/approval/approvalRouter.ts(314,25): error TS2551: Property 'offeredShiftUnitId' does not exist on type '{ status: OfferStatus; id: string; createdAt: Date; updatedAt: Date; managerId: string | null; requestedShiftId: string; offeredShiftId: string; requesterId: string; ... 9 more ...; expiresAt: Date; }'. Did you mean 'offeredShiftId'?
+src/lib/approval/approvalRouter.ts(390,11): error TS2353: Object literal may only specify known properties, and 'approvedAt' does not exist in type '(Without<SwapOfferUpdateInput, SwapOfferUncheckedUpdateInput> & SwapOfferUncheckedUpdateInput) | (Without<...> & SwapOfferUpdateInput)'.
+src/lib/approval/approvalRouter.ts(400,11): error TS2353: Object literal may only specify known properties, and 'assignedToId' does not exist in type '(Without<ShiftUpdateInput, ShiftUncheckedUpdateInput> & ShiftUncheckedUpdateInput) | (Without<...> & ShiftUpdateInput)'.
+src/lib/approval/approvalRouter.ts(400,35): error TS2339: Property 'recipientId' does not exist on type '{ requestedShift: { status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; ... 13 more ...; approvedBy: string | null; }; offeredShift: { ...; }; } & { ...; }'.
+src/lib/approval/approvalRouter.ts(407,11): error TS2353: Object literal may only specify known properties, and 'assignedToId' does not exist in type '(Without<ShiftUpdateInput, ShiftUncheckedUpdateInput> & ShiftUncheckedUpdateInput) | (Without<...> & ShiftUpdateInput)'.
+src/lib/approval/approvalRouter.ts(449,11): error TS2353: Object literal may only specify known properties, and 'requester' does not exist in type 'SwapOfferInclude<DefaultArgs>'.
+src/lib/approval/approvalRouter.ts(462,11): error TS2353: Object literal may only specify known properties, and 'requiresManagerApproval' does not exist in type '(Without<SwapOfferUpdateInput, SwapOfferUncheckedUpdateInput> & SwapOfferUncheckedUpdateInput) | (Without<...> & SwapOfferUpdateInput)'.
+src/lib/approval/approvalRouter.ts(512,39): error TS2322: Type '"IN_REVIEW"' is not assignable to type 'OfferStatus'.
+src/lib/approval/approvalRouter.ts(520,9): error TS2322: Type '"APPROVED"' is not assignable to type 'OfferStatus | EnumOfferStatusFilter<"SwapOffer"> | undefined'.
+src/lib/approval/approvalRouter.ts(527,9): error TS2322: Type '"APPROVED"' is not assignable to type 'OfferStatus | EnumOfferStatusFilter<"SwapOffer"> | undefined'.
+src/lib/approval/approvalRouter.ts(533,9): error TS2322: Type '"REJECTED"' is not assignable to type 'OfferStatus | EnumOfferStatusFilter<"SwapOffer"> | undefined'.
+src/lib/approval/approvalRouter.ts(539,9): error TS2322: Type '"APPROVED"' is not assignable to type 'OfferStatus | EnumOfferStatusFilter<"SwapOffer"> | undefined'.
+src/lib/approval/approvalRouter.ts(541,22): error TS2322: Type 'null' is not assignable to type 'string | Date | NestedDateTimeFilter<"SwapOffer"> | undefined'.
+src/lib/approval/approvalRouter.ts(545,9): error TS2353: Object literal may only specify known properties, and 'approvedAt' does not exist in type 'SwapOfferSelect<DefaultArgs>'.
+src/lib/approval/approvalRouter.ts(552,14): error TS2339: Property 'approvedAt' does not exist on type '{ status: OfferStatus; id: string; createdAt: Date; updatedAt: Date; managerId: string | null; requestedShiftId: string; offeredShiftId: string; requesterId: string; ... 9 more ...; expiresAt: Date; }'.
+src/lib/approval/approvalRouter.ts(553,27): error TS2339: Property 'approvedAt' does not exist on type '{ status: OfferStatus; id: string; createdAt: Date; updatedAt: Date; managerId: string | null; requestedShiftId: string; offeredShiftId: string; requesterId: string; ... 9 more ...; expiresAt: Date; }'.
+src/lib/auth.ts(125,66): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(s: string, hash: string): Promise<boolean>', gave the following error.
+    Argument of type 'string | null' is not assignable to parameter of type 'string'.
+      Type 'null' is not assignable to type 'string'.
+  Overload 2 of 2, '(s: string, hash: string, callback?: ((err: Error | null, success: boolean) => void) | undefined, progressCallback?: ((percent: number) => void) | undefined): void', gave the following error.
+    Argument of type 'string | null' is not assignable to parameter of type 'string'.
+      Type 'null' is not assignable to type 'string'.
+src/lib/auth/middleware.ts(52,16): error TS2353: Object literal may only specify known properties, and 'token' does not exist in type 'SessionWhereUniqueInput'.
+src/lib/auth/middleware.ts(66,29): error TS2551: Property 'expiresAt' does not exist on type '{ id: string; userId: string; sessionToken: string; expires: Date; }'. Did you mean 'expires'?
+src/lib/auth/middleware.ts(71,23): error TS2339: Property 'user' does not exist on type '{ id: string; userId: string; sessionToken: string; expires: Date; }'.
+src/lib/auth/middleware.ts(72,22): error TS2339: Property 'user' does not exist on type '{ id: string; userId: string; sessionToken: string; expires: Date; }'.
+src/lib/auth/middleware.ts(73,21): error TS2339: Property 'user' does not exist on type '{ id: string; userId: string; sessionToken: string; expires: Date; }'.
+src/lib/auth/middleware.ts(74,27): error TS2339: Property 'user' does not exist on type '{ id: string; userId: string; sessionToken: string; expires: Date; }'.
+src/lib/coins/coinEconomy.ts(11,30): error TS2724: '"@prisma/client"' has no exported member named 'NotificationType'. Did you mean 'Notification'?
+src/lib/coins/coinEconomy.ts(98,34): error TS2339: Property 'coinBalance' does not exist on type '{ id: string; name: string | null; createdAt: Date; updatedAt: Date; email: string; emailVerified: Date | null; image: string | null; password: string | null; role: UserRole; ... 12 more ...; facilityId: string | null; }'.
+src/lib/coins/coinEconomy.ts(99,40): error TS2339: Property 'coinBalance' does not exist on type '{ id: string; name: string | null; createdAt: Date; updatedAt: Date; email: string; emailVerified: Date | null; image: string | null; password: string | null; role: UserRole; ... 12 more ...; facilityId: string | null; }'.
+src/lib/coins/coinEconomy.ts(123,11): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type '(Without<UserUpdateInput, UserUncheckedUpdateInput> & UserUncheckedUpdateInput) | (Without<...> & UserUpdateInput)'.
+src/lib/coins/coinEconomy.ts(134,11): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type '(Without<UserUpdateInput, UserUncheckedUpdateInput> & UserUncheckedUpdateInput) | (Without<...> & UserUpdateInput)'.
+src/lib/coins/coinEconomy.ts(142,16): error TS2339: Property 'coinTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/coins/coinEconomy.ts(194,15): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type 'UserSelect<DefaultArgs>'.
+src/lib/coins/coinEconomy.ts(206,31): error TS2339: Property 'coinBalance' does not exist on type '{ id: string; name: string | null; createdAt: Date; updatedAt: Date; email: string; emailVerified: Date | null; image: string | null; password: string | null; role: UserRole; ... 12 more ...; facilityId: string | null; }'.
+src/lib/coins/coinEconomy.ts(228,7): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type 'UserSelect<DefaultArgs>'.
+src/lib/coins/coinEconomy.ts(239,26): error TS2339: Property 'coinBalance' does not exist on type '{ id: string; name: string | null; createdAt: Date; updatedAt: Date; email: string; emailVerified: Date | null; image: string | null; password: string | null; role: UserRole; ... 12 more ...; facilityId: string | null; }'.
+src/lib/coins/coinEconomy.ts(268,35): error TS2339: Property 'coinBalance' does not exist on type '{ id: string; name: string | null; createdAt: Date; updatedAt: Date; email: string; emailVerified: Date | null; image: string | null; password: string | null; role: UserRole; ... 12 more ...; facilityId: string | null; }'.
+src/lib/coins/coinEconomy.ts(281,11): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type '(Without<UserUpdateInput, UserUncheckedUpdateInput> & UserUncheckedUpdateInput) | (Without<...> & UserUpdateInput)'.
+src/lib/coins/coinEconomy.ts(289,16): error TS2339: Property 'coinTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/coins/coinEconomy.ts(341,11): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type 'UserWhereInput'.
+src/lib/coins/coinEconomy.ts(347,11): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type 'UserSelect<DefaultArgs>'.
+src/lib/coins/coinEconomy.ts(354,31): error TS2339: Property 'coinBalance' does not exist on type '{ id: string; name: string | null; createdAt: Date; updatedAt: Date; email: string; emailVerified: Date | null; image: string | null; password: string | null; role: UserRole; ... 12 more ...; facilityId: string | null; }'.
+src/lib/coins/coinEconomy.ts(359,18): error TS2339: Property 'coinReset' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/coins/coinEconomy.ts(367,11): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type '(Without<UserUpdateManyMutationInput, UserUncheckedUpdateManyInput> & UserUncheckedUpdateManyInput) | (Without<...> & UserUpdateManyMutationInput)'.
+src/lib/coins/coinEconomy.ts(378,9): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type 'UserWhereInput'.
+src/lib/coins/coinEconomy.ts(437,7): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type 'UserWhereInput'.
+src/lib/coins/coinEconomy.ts(458,36): error TS2339: Property 'coinTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/coins/coinEconomy.ts(477,13): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type '(Without<UserUpdateInput, UserUncheckedUpdateInput> & UserUncheckedUpdateInput) | (Without<...> & UserUpdateInput)'.
+src/lib/coins/coinEconomy.ts(491,13): error TS2353: Object literal may only specify known properties, and 'coinBalance' does not exist in type '(Without<UserUpdateInput, UserUncheckedUpdateInput> & UserUncheckedUpdateInput) | (Without<...> & UserUpdateInput)'.
+src/lib/coins/coinEconomy.ts(502,16): error TS2339: Property 'coinTransaction' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/notifications/notificationEngine.ts(8,38): error TS2724: '"@prisma/client"' has no exported member named 'NotificationType'. Did you mean 'Notification'?
+src/lib/notifications/notificationEngine.ts(125,9): error TS2353: Object literal may only specify known properties, and 'notificationPreferences' does not exist in type 'UserSelect<DefaultArgs>'.
+src/lib/notifications/notificationEngine.ts(139,29): error TS2339: Property 'notificationPreferences' does not exist on type '{ id: string; name: string | null; createdAt: Date; updatedAt: Date; email: string; emailVerified: Date | null; image: string | null; password: string | null; role: UserRole; ... 12 more ...; facilityId: string | null; }'.
+src/lib/notifications/notificationEngine.ts(157,9): error TS2322: Type 'NotificationData' is not assignable to type 'NullableJsonNullValueInput | InputJsonValue | undefined'.
+  Type 'NotificationData' is missing the following properties from type 'readonly (InputJsonValue | null)[]': length, concat, join, slice, and 26 more.
+src/lib/notifications/notificationEngine.ts(253,28): error TS2551: Property 'recipientId' does not exist on type '{ status: OfferStatus; id: string; createdAt: Date; updatedAt: Date; managerId: string | null; requestedShiftId: string; offeredShiftId: string; requesterId: string; ... 9 more ...; expiresAt: Date; } & { ...; }'. Did you mean 'recipient'?
+src/lib/notifications/notificationEngine.ts(267,11): error TS2551: Property 'recipientId' does not exist on type '{ status: OfferStatus; id: string; createdAt: Date; updatedAt: Date; managerId: string | null; requestedShiftId: string; offeredShiftId: string; requesterId: string; ... 9 more ...; expiresAt: Date; } & { ...; }'. Did you mean 'recipient'?
+src/lib/notifications/notificationEngine.ts(473,9): error TS2561: Object literal may only specify known properties, but 'readAt' does not exist in type '(Without<NotificationUpdateManyMutationInput, NotificationUncheckedUpdateManyInput> & NotificationUncheckedUpdateManyInput) | (Without<...> & NotificationUpdateManyMutationInput)'. Did you mean to write 'read'?
+src/lib/notifications/notificationEngine.ts(505,9): error TS2561: Object literal may only specify known properties, but 'readAt' does not exist in type '(Without<NotificationUpdateManyMutationInput, NotificationUncheckedUpdateManyInput> & NotificationUncheckedUpdateManyInput) | (Without<...> & NotificationUpdateManyMutationInput)'. Did you mean to write 'read'?
+src/lib/notifications/notificationEngine.ts(584,9): error TS2561: Object literal may only specify known properties, but 'readAt' does not exist in type 'NotificationWhereInput'. Did you mean to write 'read'?
+src/lib/notifications/notificationService.ts(38,7): error TS2322: Type 'Record<string, unknown>' is not assignable to type 'NullableJsonNullValueInput | InputJsonValue | undefined'.
+  Type 'Record<string, unknown>' is missing the following properties from type 'readonly (InputJsonValue | null)[]': length, concat, join, slice, and 26 more.
+src/lib/reservations/reservationManager.ts(11,44): error TS2724: '"@prisma/client"' has no exported member named 'NotificationType'. Did you mean 'Notification'?
+src/lib/reservations/reservationManager.ts(110,16): error TS2339: Property 'reservation' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/reservations/reservationManager.ts(127,9): error TS2353: Object literal may only specify known properties, and 'shiftId' does not exist in type 'CreateNotificationOptions'.
+src/lib/reservations/reservationManager.ts(188,16): error TS2339: Property 'reservation' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/reservations/reservationManager.ts(209,11): error TS2353: Object literal may only specify known properties, and 'shiftId' does not exist in type 'CreateNotificationOptions'.
+src/lib/reservations/reservationManager.ts(294,16): error TS2339: Property 'reservation' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/reservations/reservationManager.ts(316,11): error TS2353: Object literal may only specify known properties, and 'shiftId' does not exist in type 'CreateNotificationOptions'.
+src/lib/reservations/reservationManager.ts(389,20): error TS2339: Property 'reservation' does not exist on type 'Omit<PrismaClient<PrismaClientOptions, never, DefaultArgs>, "$connect" | "$disconnect" | "$on" | "$transaction" | "$use" | "$extends">'.
+src/lib/reservations/reservationManager.ts(414,15): error TS2353: Object literal may only specify known properties, and 'shiftId' does not exist in type 'CreateNotificationOptions'.
+src/lib/security/rateLimit.ts(139,32): error TS2802: Type 'MapIterator<[string, RateLimitEntry]>' can only be iterated through when using the '--downlevelIteration' flag or with a '--target' of 'es2015' or higher.
+src/lib/validators/managerSchema.ts(7,10): error TS2724: '"@prisma/client"' has no exported member named 'SwapOfferStatus'. Did you mean 'OfferStatus'?
+src/lib/validators/managerSchema.ts(7,27): error TS2305: Module '"@prisma/client"' has no exported member 'RequestTier'.
+src/lib/validators/notificationSchema.ts(7,10): error TS2724: '"@prisma/client"' has no exported member named 'NotificationType'. Did you mean 'Notification'?
+src/lib/validators/notificationSchema.ts(7,28): error TS2305: Module '"@prisma/client"' has no exported member 'NotificationPriority'.
+src/lib/validators/shiftSchema.ts(7,21): error TS2305: Module '"@prisma/client"' has no exported member 'RequiredRole'.
+src/lib/validators/shiftSchema.ts(61,32): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(def: "BASE" | "WEEKEND_NIGHT" | "WEEKEND_DAY" | "HOLIDAY"): ZodDefault<ZodNativeEnum<{ BASE: "BASE"; WEEKEND_DAY: "WEEKEND_DAY"; WEEKEND_NIGHT: "WEEKEND_NIGHT"; HOLIDAY: "HOLIDAY"; }>>', gave the following error.
+    Argument of type '"STANDARD"' is not assignable to parameter of type '"BASE" | "WEEKEND_NIGHT" | "WEEKEND_DAY" | "HOLIDAY"'.
+  Overload 2 of 2, '(def: () => "BASE" | "WEEKEND_NIGHT" | "WEEKEND_DAY" | "HOLIDAY"): ZodDefault<ZodNativeEnum<{ BASE: "BASE"; WEEKEND_DAY: "WEEKEND_DAY"; WEEKEND_NIGHT: "WEEKEND_NIGHT"; HOLIDAY: "HOLIDAY"; }>>', gave the following error.
+    Argument of type 'string' is not assignable to parameter of type '() => "BASE" | "WEEKEND_NIGHT" | "WEEKEND_DAY" | "HOLIDAY"'.
+src/lib/validators/shiftSchema.ts(70,35): error TS18046: 'data.startTime' is of type 'unknown'.
+src/lib/validators/shiftSchema.ts(71,31): error TS18046: 'data.endTime' is of type 'unknown'.
+src/lib/validators/shiftSchema.ts(110,52): error TS2339: Property 'split' does not exist on type '{}'.
+src/lib/validators/shiftSchema.ts(111,46): error TS2339: Property 'split' does not exist on type '{}'.
+src/lib/validators/swapOfferSchema.ts(7,10): error TS2724: '"@prisma/client"' has no exported member named 'SwapOfferStatus'. Did you mean 'OfferStatus'?
+src/lib/validators/swapValidation.ts(92,35): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/validators/swapValidation.ts(94,62): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/validators/swapValidation.ts(99,35): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/validators/swapValidation.ts(101,62): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/validators/swapValidation.ts(167,7): error TS2353: Object literal may only specify known properties, and 'assignedToId' does not exist in type 'ShiftWhereInput'.
+src/lib/validators/swapValidation.ts(212,11): error TS2353: Object literal may only specify known properties, and 'recipientId' does not exist in type 'SwapOfferWhereInput'.
+src/lib/validators/swapValidation.ts(215,37): error TS2322: Type '"IN_REVIEW"' is not assignable to type 'OfferStatus'.
+src/lib/validators/swapValidation.ts(232,11): error TS2353: Object literal may only specify known properties, and 'recipientId' does not exist in type 'SwapOfferWhereInput'.
+src/lib/validators/swapValidation.ts(234,7): error TS2322: Type '"COMPLETED"' is not assignable to type 'OfferStatus | EnumOfferStatusFilter<"SwapOffer"> | undefined'.
+src/lib/validators/swapValidation.ts(275,33): error TS2353: Object literal may only specify known properties, and 'recipientId' does not exist in type 'SwapOfferWhereInput'.
+src/lib/validators/swapValidation.ts(276,33): error TS2353: Object literal may only specify known properties, and 'recipientId' does not exist in type 'SwapOfferWhereInput'.
+src/lib/validators/swapValidation.ts(278,7): error TS2322: Type '"COMPLETED"' is not assignable to type 'OfferStatus | EnumOfferStatusFilter<"SwapOffer"> | undefined'.
+src/lib/validators/swapValidation.ts(344,17): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/validators/swapValidation.ts(344,36): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/validators/swapValidation.ts(448,38): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/lib/validators/swapValidation.ts(449,55): error TS2339: Property 'unitId' does not exist on type '{ status: ShiftStatus; id: string; createdAt: Date; updatedAt: Date; facilityId: string; startTime: Date; endTime: Date; durationHours: number; date: Date; ... 12 more ...; approvedBy: string | null; }'.
+src/middleware.ts(260,34): error TS2322: Type 'Request' is not assignable to type 'NextRequest | (IncomingMessage & { cookies: Partial<{ [key: string]: string; }>; }) | NextApiRequest'.
+  Type 'Request' is missing the following properties from type 'NextRequest': cookies, geo, ip, nextUrl, and 3 more.
+src/middleware.ts(297,7): error TS2322: Type 'Request' is not assignable to type 'NextRequest | (IncomingMessage & { cookies: Partial<{ [key: string]: string; }>; }) | NextApiRequest'.
+  Type 'Request' is missing the following properties from type 'NextRequest': cookies, geo, ip, nextUrl, and 3 more.
